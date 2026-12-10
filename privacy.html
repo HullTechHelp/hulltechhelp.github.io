@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How the Hull Tech Help Uploader handles YouTube and Google user data.">
+  <title>Privacy policy | Hull Tech Help Uploader</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <p class="brand">Hull Tech Help Uploader</p>
+      <h1>Privacy policy</h1>
+      <p class="lede">How the uploader uses YouTube data to operate the Hull Tech Help channel.</p>
+    </header>
+    <section>
+      <h2>Data we use</h2>
+      <p>The channel owner authorizes the uploader through Google OAuth. The tool uses the channel ID, upload metadata, and video status to verify the destination, avoid duplicate uploads, and confirm scheduled releases. It may use the text, date, and like count of top-level channel comments from the current week to choose a viewer-requested lesson.</p>
+    </section>
+    <section>
+      <h2>How we use and store data</h2>
+      <p>The uploader sends videos, titles, descriptions, thumbnails, and scheduling instructions to YouTube. The scheduler runs on GitHub Actions and uses its encrypted repository secrets to store the YouTube connection. GitHub processes that connection while running the authorized workflow. The automated comment selector reads comments for topic matching. It does not publish the comment text or viewer names as part of its output.</p>
+      <p>Hull Tech Help does not sell Google user data or use it for advertising profiles. The uploader’s use of Google user data follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements. YouTube use is also subject to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+    </section>
+    <section>
+      <h2>Control and contact</h2>
+      <p>The channel owner can <a href="https://myaccount.google.com/connections">revoke uploader access in Google Account settings</a> and remove the repository secret. Viewers can manage their comments on YouTube.</p>
+      <p>For questions or requests about the uploader, use its <a href="https://github.com/HullTechHelp/hulltechhelp.github.io/issues/new">public support form</a>. Keep passwords, tokens, and private account details out of the form.</p>
+    </section>
+    <footer><a href="index.html">Uploader home</a></footer>
+  </main>
+</body>
+</html>
